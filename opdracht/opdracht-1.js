@@ -15,6 +15,7 @@ let player = {
 
 // console.log(`Player name is ${player.name}`);
 // player.name = 1;
+// console.log(`Player name is now ${player.name}`);
 
 // player.health = 999;
 // console.log(`Player has ${player.hp} HP`);
